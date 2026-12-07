@@ -216,7 +216,7 @@ footer .fine{margin-top:56px;font-size:14px;color:#a79b8c;display:flex;justify-c
 
 <script>
 {
-const CV_URL = 'Aidan-Du-Preez-CV.pdf';
+const CV_URL = '';  // add a CV file name here once chosen
 const LINKEDIN_URL = 'https://www.linkedin.com/in/aidan-du-preez-585051274';
 
 const P = [
@@ -289,21 +289,23 @@ const P = [
   stack:'Python, Claude, SQLite, scheduled jobs',
   links:[['Walkthrough on request','mailto:ahd2141@columbia.edu?subject=Research%20pipeline']],
   tags:['Agents','Fact-checking gate','Measured weekly']},
- {id:'beau', lane:'AI for a real business', title:'Beau Constantia command centre',
-  find:'A command centre for my family\'s wine farm in Constantia, Cape Town. Every review lands in one inbox with drafts in the house voice, and every Monday it checks whether ChatGPT, Gemini and the rest actually recommend the estate.',
-  whyShort:'Guests ask an AI where to go before they ask Google. A small estate has no idea what it says.',
-  why:['More guests now ask an AI assistant where to eat and taste wine than search for it. A small estate has no way of knowing whether those answers mention it, or what they say.',
-       'Rather than pay for a one-off audit, I built real software the team can share: a web app, a data pipeline and scheduled agents that track reviews, draft replies under strict house rules and measure AI search visibility week by week.'],
-  found:['Imported the estate\'s full review history and drafted replies only where they are still useful.',
-         'Weekly AI visibility, rank and sentiment against competing estates, with the sources each assistant cites.',
+ {id:'beau', lane:'AI for a family business', title:'Beau Constantia: SEO and AI search for a family wine estate',
+  find:'A small estate with a big vision. I built the command centre that helps my family\'s wine farm in Constantia, Cape Town, show up when international visitors search, and when they ask ChatGPT, Gemini or Perplexity where to go.',
+  whyShort:'A small team with a big vision, and agencies charging a fortune to help. So I audited it and built the tools myself.',
+  why:['Beau Constantia started as a family project on the slopes of Constantia Nek and grew into an estate with a strong name in the local market. The next step is the international visitor: someone in London or New York planning a trip to the Cape, who now searches on Google and, more and more, simply asks an AI assistant where to taste wine.',
+       'A small team has no time to track any of that, and the agencies quoting to do it charge a lot for a one-off report. I wanted to help my family\'s business properly, so I audited where the estate stands in search and AI answers, then built software the team can keep using: one inbox for every review with replies drafted in the house voice, and a weekly check of how the estate ranks in traditional search (SEO) and in AI answers (AEO) against the estates it competes with.'],
+  found:['A baseline of where the estate appears, and where it doesn\'t, when AI assistants are asked for the best wine estates in Constantia and the Cape.',
+         'The full review history in one place, with reply drafts only where a reply still helps.',
+         'Week-by-week visibility, rank and sentiment against competing estates, with the sources each assistant relies on, so the team knows what to fix.',
          'Shown here with sample data only.'],
-  how:['Reply drafts follow fixed rules: no prices, hours or awards, no echoing complaints, and legal or safety issues are escalated, never drafted.',
-       'Nine agents run on a schedule: reviews, AI search probes, suggestions, competitors and replies.',
-       'Next.js app, Python pipeline, Postgres, deployed on Vercel.'],
+  how:['Search and AI answer probes run on a schedule and log visibility, rank, sentiment and cited sources.',
+       'Reply drafts follow fixed house rules: no prices, hours or awards, no echoing complaints, and legal or safety issues are escalated, never drafted.',
+       'Nine agents cover reviews, AI search, suggestions, competitors and replies.',
+       'Next.js app, Python pipeline, Postgres, deployed on Vercel for a team of a few people.'],
   shots:[],
   stack:'Next.js, Python, Postgres (Neon), Vercel',
-  links:[['Walkthrough on request','mailto:ahd2141@columbia.edu?subject=Beau%20Constantia%20command%20centre']],
-  tags:['Reviews','AI search visibility','Production app']}
+  links:[['Walkthrough on request','mailto:ahd2141@columbia.edu?subject=Beau%20Constantia']],
+  tags:['SEO','AEO and AI search','Family business']}
 ];
 
 const $ = s => document.querySelector(s);
